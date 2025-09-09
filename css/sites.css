@@ -1,0 +1,90 @@
+.site {
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.site__logo {
+  width: 100%;
+  max-width: 980px;
+  font-size: 40px;
+  height: 50px;
+  margin-bottom: 30px;
+}
+.site__container {
+  width: 100%;
+  max-width: 845px;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+.site__box {
+  width: 200px;
+  height: 100%;
+  margin: 0 auto;
+}
+.sites__howmadethis {
+  width: 200px;
+  height: 200px;
+  cursor: pointer;
+  position: relative;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+}
+.sites__howmadethis__img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  position: relative;
+  z-index: 2;
+}
+.sites__background {
+  position: absolute;
+  width: 100%;
+  height: 50%;
+  background-color: rgba(62, 113, 255);
+  transition: all 1s;
+  z-index: 1;
+  display: flex;
+  justify-content: flex-start;
+  align-items: start;
+  color: white;
+  opacity: 0;
+  padding: 10px 0 0 10px;
+}
+.sites__howmadethis:hover > .sites__background {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(62, 113, 255, 0.7);
+  top: 0;
+  left: 0;
+  color: white;
+  opacity: 1;
+}
+.notyet {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}
+.line {
+  width: 40px;
+  height: 1px;
+  margin: 0 auto;
+  background-color: black;
+  margin-top: 100px;
+}
+
+@media screen and (max-width: 480px) {
+  .site__logo {
+    text-align: center;
+  }
+  .site__container {
+    grid-template-columns: repeat(1, 1fr);
+    margin: 0 auto;
+  }
+}

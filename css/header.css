@@ -1,0 +1,85 @@
+header {
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  background-color: #ffffff;
+  z-index: 999;
+}
+.header__title {
+  width: 100%;
+  height: 70px;
+  max-width: 980px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.title__a {
+  width: 100%;
+  height: 100%;
+  font-size: 30px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+}
+.title__link {
+  height: 100%;
+  flex-direction: row;
+  align-items: center;
+  display: block;
+  display: flex;
+}
+.title__link__word {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 100%;
+  cursor: pointer;
+  padding: 25px 25px;
+}
+.title__link__word {
+  transition: all 0.5s;
+}
+.title__burger {
+  opacity: 1;
+  margin: auto 0;
+  text-align: end;
+  font-size: 30px;
+  display: none;
+}
+.ri-menu-line {
+  display: flex;
+  align-items: center;
+}
+.word__home:hover {
+  background-color: red;
+  color: white;
+}
+.word__climb:hover {
+  background-color: rgb(236, 153, 29);
+  color: white;
+}
+.word__work:hover {
+  background-color: rgb(255, 238, 84);
+}
+.word__blog:hover {
+  background-color: rgb(127, 255, 88);
+  color: white;
+}
+.word__contact:hover {
+  background-color: rgb(23, 121, 187);
+  color: white;
+}
+@media screen and (max-width: 480px) {
+  .header__title {
+    padding: 0 80px;
+  }
+  .title__burger {
+    display: block;
+  }
+  .title__link {
+    display: none;
+  }
+}
